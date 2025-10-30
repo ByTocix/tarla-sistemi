@@ -1,0 +1,90 @@
+[30-Oct-2025 19:32:02 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:51 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:51 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:51 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:53 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:53 UTC] Login attempt for username: 123456
+[30-Oct-2025 19:33:53 UTC] User found: 123456 (ID: 10, Role ID: 3)
+[30-Oct-2025 19:33:53 UTC] ✅ Password verified successfully
+[30-Oct-2025 19:33:53 UTC] ✅ LOG CREATED - Driver: 10, Type: login, ID: 40
+[30-Oct-2025 19:33:53 UTC] ✅ Driver login log created: 40
+[30-Oct-2025 19:33:53 UTC] ✅ LOGIN SUCCESSFUL for user: 123456
+[30-Oct-2025 19:33:53 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:54 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:33:56 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:05 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:06 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:25 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:35 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:39 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:34:40 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:36:18 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:37:19 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:37:20 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:41:20 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:41:30 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:41:34 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:41:36 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:41:37 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:46:49 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:46:49 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 221
+[30-Oct-2025 19:46:49 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 223
+[30-Oct-2025 19:46:49 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 221
+[30-Oct-2025 19:46:49 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 223
+[30-Oct-2025 19:47:12 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:47:12 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 221
+[30-Oct-2025 19:47:12 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 223
+[30-Oct-2025 19:47:12 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 221
+[30-Oct-2025 19:47:12 UTC] PHP Warning:  Undefined array key "created_by" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 223
+[30-Oct-2025 19:50:31 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:50:32 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:50:44 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:50:44 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:51:13 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:55:20 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:55:22 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:55:36 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:55:36 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:55:41 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:56:49 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:56:52 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:56:53 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:56:55 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 19:58:55 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:00:29 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:00:33 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:00:35 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:00:39 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:00:46 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:01:29 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:01:36 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:01:39 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:01:41 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:02:03 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:02:04 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:03:27 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:03:27 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:07:33 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:07:35 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:07:38 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:07:40 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:07:40 UTC] PHP Warning:  Undefined array key "area" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 354
+[30-Oct-2025 20:07:40 UTC] PHP Warning:  Undefined array key "crop_type" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 367
+[30-Oct-2025 20:07:40 UTC] PHP Warning:  Undefined array key "location" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 378
+[30-Oct-2025 20:09:47 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:09:48 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:14 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:16 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:46 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:50 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:53 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:57 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:58 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:17:58 UTC] PHP Warning:  Undefined array key "crop_type" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 376
+[30-Oct-2025 20:17:58 UTC] PHP Warning:  Undefined array key "location" in /home/u927553505/domains/omerozbek.com/public_html/tarla/user/add_task.php on line 387
+[30-Oct-2025 20:18:07 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:18:09 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:49:24 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:49:24 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:49:27 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla
+[30-Oct-2025 20:49:29 UTC] ✅ Veritabanı bağlantısı başarılı: u927553505_tarla

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>2641.kml</name>
+	<Style id="default0">
+	</Style>
+	<Placemark>
+		<name>264/1</name>
+		<styleUrl>#default0</styleUrl>
+		<Style>
+			<LineStyle>
+				<color>7f000000</color>
+			</LineStyle>
+			<PolyStyle>
+				<color>7f000000</color>
+			</PolyStyle>
+		</Style>
+		<LineString>
+			<extrude>1</extrude>
+			<tessellate>1</tessellate>
+			<coordinates>
+				27.5814681161948,41.5223305402892,0 27.58144513989,41.5221156284318,0 27.5800700698912,41.5221196514613,0 27.5801112320007,41.5224105680169,0 27.5814681161948,41.5223305402892,0 
+			</coordinates>
+		</LineString>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>

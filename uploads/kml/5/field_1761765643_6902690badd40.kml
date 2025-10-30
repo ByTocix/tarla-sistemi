@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Placemark>
+    <name>Sütlüce Mahallesi 118-ada-1-parsel</name>
+    <ExtendedData>
+      <Data name="İl">
+        <value>Kırklareli</value>
+      </Data>
+      <Data name="İlçe">
+        <value>Pınarhisar</value>
+      </Data>
+      <Data name="Mahalle">
+        <value>Sütlüce</value>
+      </Data>
+      <Data name="Ada">
+        <value>118</value>
+      </Data>
+      <Data name="ParselNo">
+        <value>1</value>
+      </Data>
+      <Data name="Alan">
+        <value>1.873,74</value>
+      </Data>
+      <Data name="Pafta">
+        <value>E19-D-22-C-3</value>
+      </Data>
+      <Data name="Nitelik">
+        <value>Tarla</value>
+      </Data>
+      <Data name="Mevkii">
+        <value>Tavukhane</value>
+      </Data>
+    </ExtendedData>
+    <Polygon>
+      <outerBoundaryIs>
+        <LinearRing>
+          <coordinates>27.59421,41.501159999999999
+27.5945,41.501089999999998
+27.594609999999999,41.501379999999997
+27.594380000000001,41.501420000000003
+27.594139999999999,41.501469999999998
+27.59395,41.501480000000001
+27.593820000000001,41.501480000000001
+27.59384,41.50141
+27.593879999999999,41.50132
+27.593910000000001,41.501269999999998
+27.593920000000001,41.50121
+27.59421,41.501159999999999</coordinates>
+        </LinearRing>
+      </outerBoundaryIs>
+    </Polygon>
+  </Placemark>
+</kml>
